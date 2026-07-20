@@ -7,6 +7,11 @@ and energy-based car routing.
 
 For more infos see [http://brouter.de/brouter](http://brouter.de/brouter).
 
+> **This fork** additionally hosts [`tools/canton-check`](tools/canton-check/README.md),
+> a CLI for planning and verifying a brouter route that visits all 26 Swiss
+> cantons. Everything below this note is upstream BRouter's own
+> documentation.
+
 
 ## BRouter on Android
 
